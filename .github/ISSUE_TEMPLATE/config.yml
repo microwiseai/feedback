@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General Discussion
+    url: https://github.com/microwiseai/feedback/discussions
+    about: For questions, ideas, and general discussions
+  - name: Documentation
+    url: https://microwiseai.com/products
+    about: Check our product documentation
